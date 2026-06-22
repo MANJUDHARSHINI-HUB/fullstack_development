@@ -1,0 +1,13 @@
+/* extra polish layer */
+
+table {
+  border-radius: 15px;
+}
+
+td {
+  font-size: 15px;
+}
+
+td:nth-child(2) {
+  font-weight: bold;
+}
