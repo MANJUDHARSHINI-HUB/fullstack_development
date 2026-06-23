@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feedback Form</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            text-align: center;
+            margin-top: 100px;
+            background-color: Tan;
+        }
+
+        input{
+            padding: 10px;
+            width: 250px;
+        }
+
+        button{
+            padding: 10px 20px;
+            margin-top: 10px;
+            background-color: blue;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Movie Feedback Form</h2>
+
+    <input type="text" id="feedback" placeholder="Enter your feedback">
+    <br><br>
+
+    <button id="btn1">Send Feedback</button>
+
+    <script>
+
+        let btn = document.getElementById("btn1");
+
+        btn.onclick = function(){
+            alert("Thank you for your feedback!");
+        };
+
+    </script>
+
+</body>
+</html>
+

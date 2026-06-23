@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather Update</title>
+
+    <style>
+        body{
+            background-color: teal;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        h1{
+            color: wheat;
+            font-family: Georgia, serif;
+        }
+
+        #weather{
+            background-color: mintcream;
+            color: darkslategray;
+            width: 350px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 15px;
+            font-size: 20px;
+            font-family: Verdana, sans-serif;
+            box-shadow: 3px 3px 10px gray;
+        }
+
+        button{
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: tomato;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Chennai Weather Update</h1>
+
+    <p id="weather">
+        Press the button for today's report
+    </p>
+
+    <button id="btn1">Check Weather</button>
+
+    <script>
+
+        let weather = document.getElementById("weather");
+        let btn = document.getElementById("btn1");
+
+        btn.onclick = function(){
+
+            weather.innerText =
+            "🌡️ Temperature: 34°C\n☀️ Condition: Sunny\n💨 Wind: 15 km/h";
+
+        };
+
+    </script>
+
+</body>
+</html>
+
